@@ -5,7 +5,7 @@ This folder contains a self-contained inference pipeline adapted from and inspir
 Reference repository: `counting_perineuronal_nets`
 
 Environment (Conda)
-- Python: 3.13
+- Python: 3.8
 - Create and activate environment:
 ```
 conda create -n env_cp38_pnnAI python==3.8 -y

@@ -5,7 +5,7 @@ AI 识别管线（PNNs 识别）
 参考仓库：`counting_perineuronal_nets`
 
 环境（Conda）
-- Python：3.13
+- Python：3.8
 - 创建并激活环境：
 ```
 conda create -n env_cp38_pnnAI python==3.8 -y
